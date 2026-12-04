@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T13:45:03",
+  "atualizado_em": "2026-12-04T13:47:22",
   "registros": [
     {
       "id": 1,
@@ -5205,6 +5205,21 @@
       "valor": 189.0,
       "observacao": "",
       "criado_em": "2026-12-04T13:45:03",
+      "origem": "APP"
+    },
+    {
+      "id": 350,
+      "placa": "FZZ8B91",
+      "data": "2026-11-23",
+      "nf_recibo": "16449",
+      "cnpj_fornecedor": "71.975.940/0001-44",
+      "nome_fornecedor": "BOSCH SERVICE",
+      "tipo_manutencao": "Corretiva",
+      "produto_servico": "TROCA OS CONJUNTOS E COLOCAR NOVO",
+      "quantidade": null,
+      "valor": 4200.0,
+      "observacao": "",
+      "criado_em": "2026-12-04T13:47:22",
       "origem": "APP"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T13:44:03",
+  "atualizado_em": "2026-12-04T13:45:03",
   "registros": [
     {
       "id": 1,
@@ -5190,6 +5190,21 @@
       "valor": 4990.0,
       "observacao": "",
       "criado_em": "2026-12-04T13:43:08",
+      "origem": "APP"
+    },
+    {
+      "id": 349,
+      "placa": "FZZ8B91",
+      "data": "2026-11-23",
+      "nf_recibo": "2002",
+      "cnpj_fornecedor": "N/C",
+      "nome_fornecedor": "RDO DO ÓLEO",
+      "tipo_manutencao": "Preventiva",
+      "produto_servico": "OLEO",
+      "quantidade": null,
+      "valor": 189.0,
+      "observacao": "",
+      "criado_em": "2026-12-04T13:45:03",
       "origem": "APP"
     }
   ]

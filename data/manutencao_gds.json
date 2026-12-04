@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-24T18:57:28",
+  "atualizado_em": "2026-12-04T13:30:38",
   "registros": [
     {
       "id": 1,
@@ -5145,6 +5145,21 @@
       "valor": 1000.0,
       "observacao": "",
       "criado_em": "2026-11-24T18:57:28",
+      "origem": "APP"
+    },
+    {
+      "id": 346,
+      "placa": "FBL5951",
+      "data": "2026-11-24",
+      "nf_recibo": "2000",
+      "cnpj_fornecedor": "N/C",
+      "nome_fornecedor": "TATÃO AUTO",
+      "tipo_manutencao": "Corretiva",
+      "produto_servico": "TROCA KITS EM  B",
+      "quantidade": null,
+      "valor": 670.0,
+      "observacao": "",
+      "criado_em": "2026-12-04T13:30:38",
       "origem": "APP"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T13:47:22",
+  "atualizado_em": "2026-12-04T13:55:22",
   "registros": [
     {
       "id": 1,
@@ -5220,6 +5220,21 @@
       "valor": 4200.0,
       "observacao": "",
       "criado_em": "2026-12-04T13:47:22",
+      "origem": "APP"
+    },
+    {
+      "id": 351,
+      "placa": "DWP7A21",
+      "data": "2026-11-23",
+      "nf_recibo": "2003",
+      "cnpj_fornecedor": "213611190000160",
+      "nome_fornecedor": "NOVA COCATLAN",
+      "tipo_manutencao": "Outros",
+      "produto_servico": "SEM NOTA DO SERVIÇO PRESTADO SOMENTE A NOTINHA DE PAGAMENTO",
+      "quantidade": null,
+      "valor": 460.0,
+      "observacao": "",
+      "criado_em": "2026-12-04T13:55:22",
       "origem": "APP"
     }
   ]

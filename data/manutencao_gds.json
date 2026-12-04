@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T13:30:38",
+  "atualizado_em": "2026-12-04T13:39:38",
   "registros": [
     {
       "id": 1,
@@ -5160,6 +5160,21 @@
       "valor": 670.0,
       "observacao": "",
       "criado_em": "2026-12-04T13:30:38",
+      "origem": "APP"
+    },
+    {
+      "id": 347,
+      "placa": "DLU8J74",
+      "data": "2026-11-18",
+      "nf_recibo": "2001",
+      "cnpj_fornecedor": "N/C",
+      "nome_fornecedor": "TATÃO AUTO",
+      "tipo_manutencao": "Preventiva",
+      "produto_servico": "CEBOLINHA OLEO; LITRO DE OLEO",
+      "quantidade": null,
+      "valor": 157.0,
+      "observacao": "",
+      "criado_em": "2026-12-04T13:39:38",
       "origem": "APP"
     }
   ]

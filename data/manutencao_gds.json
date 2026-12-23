@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T18:27:54",
+  "atualizado_em": "2026-12-23T18:33:55",
   "registros": [
     {
       "id": 1,
@@ -5250,6 +5250,21 @@
       "valor": 1822.0,
       "observacao": "",
       "criado_em": "2026-12-23T18:27:53",
+      "origem": "APP"
+    },
+    {
+      "id": 353,
+      "placa": "EUY6558",
+      "data": "2026-12-02",
+      "nf_recibo": "184020",
+      "cnpj_fornecedor": "",
+      "nome_fornecedor": "TATAO AUTO",
+      "tipo_manutencao": "Corretiva",
+      "produto_servico": "TROCA TERMINAL DIREÇÃO, TROCA DOS 2 COXINS E TERMINAL",
+      "quantidade": null,
+      "valor": 285.0,
+      "observacao": "",
+      "criado_em": "2026-12-23T18:33:55",
       "origem": "APP"
     }
   ]

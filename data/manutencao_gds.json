@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T13:55:22",
+  "atualizado_em": "2026-12-23T18:27:54",
   "registros": [
     {
       "id": 1,
@@ -5235,6 +5235,21 @@
       "valor": 460.0,
       "observacao": "",
       "criado_em": "2026-12-04T13:55:22",
+      "origem": "APP"
+    },
+    {
+      "id": 352,
+      "placa": "EQT3D56",
+      "data": "2026-12-02",
+      "nf_recibo": "433282",
+      "cnpj_fornecedor": "",
+      "nome_fornecedor": "COCOTLAN AUTO PEÇAS",
+      "tipo_manutencao": "Outros",
+      "produto_servico": "AMORTECEDOR DIANTEIRO, BRACO AXIAL, COXIM AMORTECEDOR TRASEIRO, AMORTECEDOR DIANTEIRO COMPLETO, TERMINAL DIRECAO LADO ESQUERDO",
+      "quantidade": null,
+      "valor": 1822.0,
+      "observacao": "",
+      "criado_em": "2026-12-23T18:27:53",
       "origem": "APP"
     }
   ]
